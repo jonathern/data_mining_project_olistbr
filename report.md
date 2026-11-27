@@ -21,6 +21,7 @@ A documented preparation pipeline fixed several silent data-quality problems bef
 
 Recommendations are scaled to the strength of the evidence, and every pattern-based intervention is framed as a hypothesis to be tested.
 
+The repository is [available online here](https://github.com/jonathern/data_mining_project_olistbr).
 
 
 ## 1. Introduction
@@ -38,7 +39,7 @@ Olist is a Brazilian marketplace integrator: small and medium-sized merchants li
 | RQ3 | Which orders are unusual enough to merit operational review, and why? | Anomaly detection |
 | RQ4 | Can we predict, at purchase time, whether an order will be late and how many days it will take? | Supervised classification and regression |
 
-All analyses are implemented in a single executable notebook, `notebooks/1_exploration.ipynb`. Every number reported here is produced by that notebook.
+All analyses are implemented in a single executable notebook, `notebooks/Notebook.ipynb`. Every number reported here is produced by that notebook.
 
 
 
@@ -477,12 +478,12 @@ AUC by test month ranges from 0.70 to 0.81 (May 0.73, June 0.70, July 0.73, Augu
 
 ## 8. Reproducibility
 
-- **Code.** All steps are in `notebooks/1_exploration.ipynb`, in execution order: data loading → data exploration and preparation (with a decision table) → market basket → seller segmentation → unusual orders (including a preparation sensitivity check) → delivery prediction (including the congestion-feature sensitivity check). Each step is followed by a markdown cell that justifies it and interprets the outputs.
+- **Code.** All steps are in `notebooks/Notebook.ipynb`, in execution order: data loading → data exploration and preparation (with a decision table) → market basket → seller segmentation → unusual orders (including a preparation sensitivity check) → delivery prediction (including the congestion-feature sensitivity check). Each step is followed by a markdown cell that justifies it and interprets the outputs.
 - **Data.** Downloaded programmatically with `kagglehub` (`olistbr/brazilian-ecommerce`) into `data/raw/`.
 - **Environment.** Python 3.11.9, pandas 3.1.1, NumPy 2.4.6, scikit-learn 1.9.1, seaborn 0.13.2, matplotlib 3.11.2, DuckDB 2.0.1, kagglehub 1.0.3.
 - **Determinism.** All stochastic components (k-means, Isolation Forest, gradient boosting, sampling, permutation importance) use `random_state = 42`.
 - **Traceable preparation.** Every transformation of the raw tables happens in visible notebook cells and is summarised in Table 2. Nothing is changed in the raw files.
-- **Known gap.** The repository has no pinned dependency file (`requirements.txt` or lock file). Adding one would make the environment fully reproducible.
+- **Dependencies.** All package versions are pinned in `requirements.txt`; the environment can be recreated with `pip install -r requirements.txt` (see `readme.md`).
 
 
 
