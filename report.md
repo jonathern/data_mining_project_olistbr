@@ -546,14 +546,3 @@ Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and 
 Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. *PLOS ONE, 10*(3), e0118432.
 
 Tan, P.-N., Kumar, V., & Srivastava, J. (2004). Selecting the right objective measure for association analysis. *Information Systems, 29*(4), 293–313.
-
-
-## Appendix A – Notebook map
-
-| Report section | Notebook section | Main outputs |
-|---|---|---|
-| §2–4 | *Data exploration and preparation* | Table overview, missing-value and consistency checks, orders-per-month and status plots, state distributions, price/freight histograms, missing-timeline-by-category plot, preparation summary table |
-| §5.1 | *Product categories frequently purchased together* | Pair tables (order and customer level), top-pairs bar charts (count, lift), co-occurrence heatmap, basket-value comparison |
-| §5.2 | *Sellers Segmentation* | Elbow and silhouette plots with values per k, segment profile table, revenue-share bar chart, z-score heatmap, PCA scatter |
-| §5.3 | *Unusual Orders* | Rule summary, preparation sensitivity check, Isolation Forest diagnostics, prioritised review queue, rule-count and review-distribution plots, delay-vs-freight scatter, stuck-order checks |
-| §5.4 | *Delivery Arrival Delays Prediction* | Monthly late rate and promised-vs-actual plots and table, regression and classification result tables, threshold table, ROC and PR curves, predicted-vs-actual hexbin, MAE by month, permutation importance, monthly stability and importance tables, congestion-feature sensitivity check, example predictions |
